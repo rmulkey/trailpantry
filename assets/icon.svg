@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="TrailPantry logo">
+  <defs><linearGradient id="g" x1="8" x2="64" y1="4" y2="68"><stop stop-color="#fff"/><stop offset=".45" stop-color="#eef1e7"/><stop offset="1" stop-color="#d8ddc4"/></linearGradient><linearGradient id="m" x1="18" x2="54" y1="16" y2="58"><stop stop-color="#708353"/><stop offset="1" stop-color="#364328"/></linearGradient></defs>
+  <rect x="4" y="4" width="64" height="64" rx="18" fill="url(#g)"/><rect x="6" y="6" width="60" height="60" rx="16" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M20 50h32M26 50V25h20v25M30 25l6-9 6 9M24 34h24M30 42h12" fill="none" stroke="url(#m)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="17" r="5" fill="#708353"/>
+  <text x="36" y="64" text-anchor="middle" fill="#161a13" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="6.4" font-weight="900">TrailPantry</text>
+</svg>

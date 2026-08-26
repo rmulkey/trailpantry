@@ -1,0 +1,111 @@
+{
+  "slug": "trailpantry",
+  "projectName": "trailpantry",
+  "baseUrl": "https://rmulkey.github.io/trailpantry",
+  "brand": "TrailPantry",
+  "category": "Camp Kitchen And Picnic Cooking Gear",
+  "eyebrow": "Camp kitchen edit",
+  "title": "Best Camp Kitchen Gear And Picnic Cooking Accessories",
+  "description": "TrailPantry curates camp cookware, spice kits, folding tables, utensil organizers, food jars, and outdoor meal-prep accessories.",
+  "h1": "Camp kitchen gear for meals that do not feel improvised.",
+  "dek": "A field-ready shortlist for cookware, storage, fold-out prep surfaces, spice containers, and the small tools that keep outdoor meals from becoming a gear spill.",
+  "guideSlug": "camp-kitchen-gear-guide",
+  "guideTitle": "Camp Kitchen Gear Guide",
+  "guideDescription": "Compare camp cookware, spice storage, folding prep tables, utensil kits, food jars, and picnic cooking accessories before buying.",
+  "queries": [
+    "camp kitchen gear",
+    "camp cookware set",
+    "camping spice container",
+    "folding camping table kitchen",
+    "camp kitchen organizer"
+  ],
+  "palette": [
+    "#eef1e7",
+    "#161a13",
+    "#708353",
+    "#364328",
+    "#d8ddc4"
+  ],
+  "icon": "M20 50h32M26 50V25h20v25M30 25l6-9 6 9M24 34h24M30 42h12",
+  "longTailPages": [
+    {
+      "slug": "best-camp-cookware-set",
+      "title": "Best Camp Cookware Set",
+      "intent": "compact camp cooking",
+      "angle": "cookware sets that pack together, clean up reasonably, and match the way you actually cook outside",
+      "productHints": [
+        "cookware",
+        "pot",
+        "pan",
+        "set"
+      ]
+    },
+    {
+      "slug": "best-camp-kitchen-organizer",
+      "title": "Best Camp Kitchen Organizer",
+      "intent": "organized outdoor meal prep",
+      "angle": "storage pieces for utensils, spices, paper goods, and the pieces that disappear in the back of the car",
+      "productHints": [
+        "organizer",
+        "storage",
+        "kitchen",
+        "bag"
+      ]
+    },
+    {
+      "slug": "best-camping-spice-container",
+      "title": "Best Camping Spice Container",
+      "intent": "portable seasoning storage",
+      "angle": "spice containers that make camp food better without carrying half the pantry",
+      "productHints": [
+        "spice",
+        "seasoning",
+        "container",
+        "jar"
+      ]
+    },
+    {
+      "slug": "best-folding-camp-table-for-cooking",
+      "title": "Best Folding Camp Table For Cooking",
+      "intent": "portable prep surface",
+      "angle": "folding tables and prep stations to compare when a picnic table is not guaranteed",
+      "productHints": [
+        "folding",
+        "table",
+        "prep",
+        "camp"
+      ]
+    },
+    {
+      "slug": "best-camping-utensil-set",
+      "title": "Best Camping Utensil Set",
+      "intent": "outdoor utensils",
+      "angle": "utensil kits that keep eating, serving, and cleanup tools together between trips",
+      "productHints": [
+        "utensil",
+        "silverware",
+        "cutlery",
+        "set"
+      ]
+    },
+    {
+      "slug": "best-camping-food-jar",
+      "title": "Best Camping Food Jar",
+      "intent": "packed hot or cold meals",
+      "angle": "food jars and containers to compare for packed lunches, trail meals, and picnic leftovers",
+      "productHints": [
+        "food jar",
+        "insulated",
+        "container",
+        "thermos"
+      ]
+    }
+  ],
+  "affiliateTag": "deno-sites-20",
+  "lastUpdated": "2026-08-26",
+  "productCount": 0,
+  "urls": [],
+  "products": [],
+  "status": "superseded",
+  "canonicalTarget": "https://trailpantry-guide.netlify.app"
+}
